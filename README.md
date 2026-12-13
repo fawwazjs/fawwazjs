@@ -1,28 +1,28 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=dark&v=2026-11-11" width="100%" alt="About Ahmad Fawwaz: Open-source maintainer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=light&v=2026-12-13" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=dark&v=2026-12-13" width="100%" alt="About Ahmad Fawwaz: Open-source maintainer" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=light&v=2026-12-14" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=dark&v=2026-12-13" width="100%" alt="Languages on the map" />
 </picture>
 
 <a href="https://github.com/fawwazjs">GitHub</a>
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fawwazjs"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Ahmad Fawwaz's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=light&v=2026-12-13" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=dark&v=2026-12-13" width="100%" alt="A map of Ahmad Fawwaz's projects" />
 </picture></a>
 
 
 ### Up close
 
-<a href="https://github.com/fawwazjs/ngelayar"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=dark&v=2026-11-11" width="49%" alt="ngelayar: " /></picture></a>
+<a href="https://github.com/fawwazjs/ngelayar"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=light&v=2026-12-13" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=dark&v=2026-12-13" width="49%" alt="ngelayar: " /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=light&v=2026-12-13" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=dark&v=2026-12-13" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 <h1 align="center">Hello <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ahmad Fawwaz</h1>
