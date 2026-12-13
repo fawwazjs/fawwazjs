@@ -25,9 +25,6 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fawwazjs">GitSkins</a></sub>
-
-
 <h1 align="center">Hello <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ahmad Fawwaz</h1>
 
 <p align="center">
