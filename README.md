@@ -38,17 +38,20 @@
 
 
 ## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="./assets/cartographer-stats.svg" alt="Field Survey: GitHub Stats & Languages" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cartographer-stats.svg" />
+  <img src="./assets/cartographer-stats.svg" width="100%" alt="Field Survey: GitHub Stats & Languages" />
+</picture>
 
-<p align="center">
-  <img src="./assets/cartographer-trophies.svg" alt="Cartographer's Honors: GitHub Trophies" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cartographer-trophies.svg" />
+  <img src="./assets/cartographer-trophies.svg" width="100%" alt="Cartographer's Honors: GitHub Trophies" />
+</picture>
 
-<p align="center">
-  <img src="./assets/cartographer-activity.svg" alt="Voyage Chart: Contribution Activity" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cartographer-activity.svg" />
+  <img src="./assets/cartographer-activity.svg" width="100%" alt="Voyage Chart: Contribution Activity" />
+</picture>
 
 ## 🛠️ Languages & Tools
 
