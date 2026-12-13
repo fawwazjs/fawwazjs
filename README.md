@@ -30,16 +30,15 @@
 
 <h1 align="center">Hello <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ahmad Fawwaz</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- <em>I'm an aspiring AI Engineer and Data Scientist passionate about building intelligent, data-driven solutions. My interests include Artificial Intelligence, Machine Learning, Big Data, Data Engineering, and Cloud Computing. I enjoy exploring emerging technologies, developing innovative projects, and turning complex ideas into practical solutions that create real-world impact.</em>
-
 <p align="center">
   <a href="./art/sea-torii-sunset.js">
     <img src="./assets/sea-torii-sunset.gif" alt="Sea Torii Sunset" width="100%" />
   </a>
 </p>
+
+## 📌 About Me
+- <em>I'm an aspiring AI Engineer and Data Scientist passionate about building intelligent, data-driven solutions. My interests include Artificial Intelligence, Machine Learning, Big Data, Data Engineering, and Cloud Computing. I enjoy exploring emerging technologies, developing innovative projects, and turning complex ideas into practical solutions that create real-world impact.</em>
+
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -81,4 +80,4 @@
   <!---->
 </div>
 
-<p align="center"><sub>Ahmad Fawwaz · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=fawwazjs">GitSkins</a></sub></p>
+<p align="center"><sub>Ahmad Fawwaz · 2026
