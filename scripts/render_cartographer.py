@@ -94,8 +94,26 @@ LANG_COLORS = {
 FALLBACK_LANG_COLORS = ["#1f2a44", "#c0392b", "#1f5f4a", "#b7791f", "#5a8f6f", "#7b4b3a", "#8c5a6a", "#5a6478"]
 
 
+def _graphql(query, variables, token):
+    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Content-Type": "application/json",
+            "User-Agent": "cartographer-readme-cards",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        res = json.loads(resp.read().decode("utf-8"))
+    if "errors" in res:
+        raise RuntimeError(f"GraphQL error: {res['errors']}")
+    return res["data"]
+
+
 def fetch_live_data(username, token):
-    query = """
+    base_query = """
     query($login: String!) {
       user(login: $login) {
         name
@@ -136,44 +154,57 @@ def fetch_live_data(username, token):
       }
     }
     """
-    payload = json.dumps({"query": query, "variables": {"login": username}}).encode("utf-8")
-    req = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=payload,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "User-Agent": "cartographer-readme-cards",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        res = json.loads(resp.read().decode("utf-8"))
+    u = _graphql(base_query, {"login": username}, token)["user"]
+    created_year = int(u["createdAt"][:4])
+    today = datetime.date.today()
 
-    u = res["data"]["user"]
-    cal = u["contributionsCollection"]["contributionCalendar"]
-    weeks = cal["weeks"]
-    all_days = [d for w in weeks for d in w["contributionDays"]]
+    # Fetch all-time yearly calendars in a single GraphQL query so total_contributions
+    # and longest_streak always reflect true all-time activity (not just the last year).
+    year_blocks = []
+    for yr in range(created_year, today.year + 1):
+        start_iso = f"{yr}-01-01T00:00:00Z"
+        end_iso = f"{yr}-12-31T23:59:59Z"
+        year_blocks.append(
+            f'y{yr}: contributionsCollection(from: "{start_iso}", to: "{end_iso}") {{ '
+            f'contributionCalendar {{ totalContributions weeks {{ contributionDays {{ date contributionCount }} }} }} }}'
+        )
+    all_years_query = f"query($login: String!) {{ user(login: $login) {{ {' '.join(year_blocks)} }} }}"
+    all_years_data = _graphql(all_years_query, {"login": username}, token)["user"]
 
-    # Compute current & longest streak from the calendar
+    # Deduplicate days by ISO date across all years for exact all-time totals & streaks
+    day_counts = {}
+    for yr in range(created_year, today.year + 1):
+        cal_yr = all_years_data[f"y{yr}"]["contributionCalendar"]
+        for w in cal_yr["weeks"]:
+            for d in w["contributionDays"]:
+                if d["date"] <= today.isoformat():
+                    day_counts[d["date"]] = d["contributionCount"]
+
+    sorted_dates = sorted(day_counts.keys())
+    total_all_time = sum(day_counts.values())
+
     longest = 0
     cur = 0
-    for d in all_days:
-        if d["contributionCount"] > 0:
+    for dt in sorted_dates:
+        if day_counts[dt] > 0:
             cur += 1
             if cur > longest:
                 longest = cur
         else:
             cur = 0
+
     # Current streak ending today or yesterday
     current_streak = 0
-    idx = len(all_days) - 1
-    if idx >= 0 and all_days[idx]["contributionCount"] == 0:
+    idx = len(sorted_dates) - 1
+    if idx >= 0 and day_counts[sorted_dates[idx]] == 0:
         idx -= 1
-    while idx >= 0 and all_days[idx]["contributionCount"] > 0:
+    while idx >= 0 and day_counts[sorted_dates[idx]] > 0:
         current_streak += 1
         idx -= 1
 
-    # Last 26 weeks
+    # Rolling last 12 months / last 26 weeks for the Voyage Chart
+    cal = u["contributionsCollection"]["contributionCalendar"]
+    weeks = cal["weeks"]
     recent_weeks = weeks[-26:]
     weekly_counts = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in recent_weeks]
     week_labels = []
@@ -210,11 +241,11 @@ def fetch_live_data(username, token):
     return {
         "name": u["name"] or u["login"],
         "username": u["login"],
-        "created_year": int(u["createdAt"][:4]),
+        "created_year": created_year,
         "public_repos": u["repositories"]["totalCount"],
         "followers": u["followers"]["totalCount"],
         "total_stars": total_stars,
-        "total_contributions": max(year_contribs, DEFAULT_DATA["total_contributions"]),
+        "total_contributions": total_all_time,
         "year_contributions": year_contribs,
         "total_commits_year": u["contributionsCollection"]["totalCommitContributions"],
         "total_prs": u["pullRequests"]["totalCount"],
