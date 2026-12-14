@@ -80,4 +80,4 @@
   <!---->
 </div>
 
-<p align="center"><sub>Ahmad Fawwaz · 2026
+<p align="center"><sub>Ahmad Fawwaz
