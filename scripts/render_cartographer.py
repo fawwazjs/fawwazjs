@@ -18,6 +18,7 @@ import datetime
 import json
 import math
 import os
+import re
 import urllib.request
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "fawwazjs")
@@ -44,8 +45,8 @@ DEFAULT_DATA = {
     "name": "Ahmad Fawwaz",
     "username": "fawwazjs",
     "created_year": 2021,
-    "public_repos": 34,
-    "followers": 3,
+    "public_repos": 40,
+    "followers": 5,
     "total_stars": 0,
     "total_contributions": 380,
     "year_contributions": 103,
@@ -629,6 +630,29 @@ def render_activity_card(data):
     return "".join(parts)
 
 
+def sync_readme_gitskins_cache_bust(root, data):
+    """Update the &v=... cache-buster on gitskins.com URLs in README.md when stats change."""
+    readme_path = os.path.join(root, "README.md")
+    if not os.path.exists(readme_path):
+        return
+    v_tag = (
+        f"f{data['followers']}-r{data['public_repos']}-s{data['total_stars']}"
+        f"-c{data['total_contributions']}-st{data['current_streak']}"
+    )
+    with open(readme_path, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    def _repl(match):
+        url = match.group(0)
+        return re.sub(r"([?&]v=)[^&\"'\s)]+", rf"\g<1>{v_tag}", url)
+
+    updated = re.sub(r"https://www\.gitskins\.com/api/section/[^\"'\s)]+", _repl, content)
+    if updated != content:
+        with open(readme_path, "w", encoding="utf-8") as f:
+            f.write(updated)
+        print(f"Updated GitSkins cache-bust tag in README.md -> v={v_tag}")
+
+
 def main():
     data = DEFAULT_DATA
     if TOKEN:
@@ -652,6 +676,8 @@ def main():
         with open(path, "w", encoding="utf-8") as f:
             f.write(svg)
         print(f"Wrote {path} ({len(svg)} bytes)")
+
+    sync_readme_gitskins_cache_bust(root, data)
 
 
 if __name__ == "__main__":

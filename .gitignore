@@ -1,0 +1,48 @@
+# Environment variables & secrets (prevent credential leaks)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*secret*
+*secrets*
+*token*
+credentials.json
+client_secret*.json
+service-account*.json
+.npmrc
+.netrc
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs & temporary / preview files
+*.log
+tmp/
+*.tmp
+assets/_preview*
+
+# OS & editor local files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
