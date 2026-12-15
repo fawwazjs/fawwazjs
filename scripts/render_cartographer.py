@@ -635,9 +635,14 @@ def sync_readme_gitskins_cache_bust(root, data):
     readme_path = os.path.join(root, "README.md")
     if not os.path.exists(readme_path):
         return
+    now = datetime.datetime.now(datetime.timezone.utc)
+    event_name = os.environ.get("GITHUB_EVENT_NAME", "")
+    # Daily stamp prevents GitHub Camo from staying stuck on a stale GitSkins response;
+    # manual workflow_dispatch adds HHMM to force an immediate cache refresh.
+    stamp = now.strftime("%Y%m%d%H%M") if event_name == "workflow_dispatch" else now.strftime("%Y%m%d")
     v_tag = (
         f"f{data['followers']}-r{data['public_repos']}-s{data['total_stars']}"
-        f"-c{data['total_contributions']}-st{data['current_streak']}"
+        f"-c{data['total_contributions']}-st{data['current_streak']}-{stamp}"
     )
     with open(readme_path, "r", encoding="utf-8") as f:
         content = f.read()
