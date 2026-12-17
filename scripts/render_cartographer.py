@@ -19,6 +19,7 @@ import json
 import math
 import os
 import re
+import urllib.parse
 import urllib.request
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "fawwazjs")
@@ -74,6 +75,9 @@ DEFAULT_DATA = {
     "week_labels": [
         "Jun", "", "", "", "Jul", "", "", "", "Aug", "", "", "", "Sep",
         "", "", "", "", "Oct", "", "", "", "Nov", "", "", "", "Dec",
+    ],
+    "pinned_repos": [
+        ("ngelayar", "https://github.com/fawwazjs/ngelayar", ""),
     ],
 }
 
@@ -138,6 +142,15 @@ def fetch_live_data(username, token):
         }
         pullRequests { totalCount }
         issues { totalCount }
+        pinnedItems(first: 6, types: REPOSITORY) {
+          nodes {
+            ... on Repository {
+              name
+              url
+              description
+            }
+          }
+        }
         contributionsCollection {
           totalCommitContributions
           restrictedContributionsCount
@@ -238,6 +251,15 @@ def fetch_live_data(username, token):
         col = LANG_COLORS.get(lname, FALLBACK_LANG_COLORS[i % len(FALLBACK_LANG_COLORS)])
         languages.append((lname, pct, col))
 
+    pinned_repos = []
+    for node in (u.get("pinnedItems") or {}).get("nodes") or []:
+        if node and node.get("name"):
+            pinned_repos.append((
+                node["name"],
+                node.get("url") or f"https://github.com/{u['login']}/{node['name']}",
+                (node.get("description") or "").strip(),
+            ))
+
     year_contribs = cal["totalContributions"]
     return {
         "name": u["name"] or u["login"],
@@ -257,6 +279,7 @@ def fetch_live_data(username, token):
         "languages": languages or DEFAULT_DATA["languages"],
         "weekly_counts": weekly_counts,
         "week_labels": week_labels,
+        "pinned_repos": pinned_repos,
     }
 
 
@@ -630,8 +653,24 @@ def render_activity_card(data):
     return "".join(parts)
 
 
+def render_pinned_cards_html(data, v_tag):
+    """Build GitSkins map-card links for all public pinned repositories (2 per row)."""
+    username = urllib.parse.quote(data["username"], safe="")
+    cards = []
+    for idx, (name, url, desc) in enumerate(data.get("pinned_repos") or []):
+        r_enc = urllib.parse.quote(name, safe="")
+        alt = esc(f"{name}: {desc}" if desc else f"{name}: ")
+        cards.append(
+            f'<a href="{esc(url)}"><picture>'
+            f'<source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username={username}&i={idx}&r={r_enc}&mode=light&v={v_tag}" />'
+            f'<img src="https://www.gitskins.com/api/section/map-card?username={username}&i={idx}&r={r_enc}&mode=dark&v={v_tag}" width="49%" alt="{alt}" />'
+            f'</picture></a>'
+        )
+    return "\n".join(cards)
+
+
 def sync_readme_gitskins_cache_bust(root, data):
-    """Update the &v=... cache-buster on gitskins.com URLs in README.md when stats change."""
+    """Sync pinned repo cards in '### Up close' and update &v=... cache-busters in README.md."""
     readme_path = os.path.join(root, "README.md")
     if not os.path.exists(readme_path):
         return
@@ -647,15 +686,28 @@ def sync_readme_gitskins_cache_bust(root, data):
     with open(readme_path, "r", encoding="utf-8") as f:
         content = f.read()
 
+    updated = content
+
+    # 1. Auto-sync public pinned repositories inside the "### Up close" section
+    pinned = data.get("pinned_repos") or []
+    if pinned:
+        cards_html = render_pinned_cards_html(data, v_tag)
+        up_close_pat = re.compile(
+            r"(### Up close\s*\n\n)(.*?)(\n\n<picture>\s*\n\s*<source[^>]*atlas-log)",
+            re.S,
+        )
+        updated = up_close_pat.sub(lambda m: f"{m.group(1)}{cards_html}{m.group(3)}", updated, count=1)
+
+    # 2. Refresh &v=... cache-buster on all GitSkins URLs
     def _repl(match):
         url = match.group(0)
         return re.sub(r"([?&]v=)[^&\"'\s)]+", rf"\g<1>{v_tag}", url)
 
-    updated = re.sub(r"https://www\.gitskins\.com/api/section/[^\"'\s)]+", _repl, content)
+    updated = re.sub(r"https://www\.gitskins\.com/api/section/[^\"'\s)]+", _repl, updated)
     if updated != content:
         with open(readme_path, "w", encoding="utf-8") as f:
             f.write(updated)
-        print(f"Updated GitSkins cache-bust tag in README.md -> v={v_tag}")
+        print(f"Updated README.md (pinned={len(pinned)}, v={v_tag})")
 
 
 def main():
