@@ -1,33 +1,33 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=light&v=f6-r36-s0-c403-st10-20261218" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="100%" alt="About Ahmad Fawwaz: Open-source maintainer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=light&v=f6-r36-s0-c403-st10-20261219" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=fawwazjs&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="100%" alt="About Ahmad Fawwaz: Open-source maintainer" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=light&v=f6-r36-s0-c403-st10-20261218" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="100%" alt="Languages on the map" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=light&v=f6-r36-s0-c403-st10-20261219" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=fawwazjs&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="100%" alt="Languages on the map" />
 </picture>
 
 <a href="https://github.com/fawwazjs">GitHub</a>
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fawwazjs"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=light&v=f6-r36-s0-c403-st10-20261218" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="100%" alt="A map of Ahmad Fawwaz's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=light&v=f6-r36-s0-c403-st10-20261219" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=fawwazjs&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F92526178%3Fu%3D1bbe21a160d5e6aa33be9b6b9b4379121b83aed3%26v%3D4&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="100%" alt="A map of Ahmad Fawwaz's projects" />
 </picture></a>
 
 
 ### Up close
 
-<a href="https://github.com/fawwazjs/ngelayar"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=light&v=f6-r36-s0-c403-st10-20261218" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="49%" alt="ngelayar: " /></picture></a>
-<a href="https://github.com/fawwazjs/FP-AI-Kelompok7"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=1&r=FP-AI-Kelompok7&mode=light&v=f6-r36-s0-c403-st10-20261218" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=1&r=FP-AI-Kelompok7&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="49%" alt="FP-AI-Kelompok7: Final Project AI Kelompok 7 Kelas A" /></picture></a>
-<a href="https://github.com/fawwazjs/FP-CRYPTOGRAPHY-Kel11"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=2&r=FP-CRYPTOGRAPHY-Kel11&mode=light&v=f6-r36-s0-c403-st10-20261218" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=2&r=FP-CRYPTOGRAPHY-Kel11&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="49%" alt="FP-CRYPTOGRAPHY-Kel11: " /></picture></a>
-<a href="https://github.com/fawwazjs/mqtt-digital-signage"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=3&r=mqtt-digital-signage&mode=light&v=f6-r36-s0-c403-st10-20261218" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=3&r=mqtt-digital-signage&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="49%" alt="mqtt-digital-signage: " /></picture></a>
-<a href="https://github.com/arkeian/Julang"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=4&r=Julang&mode=light&v=f6-r36-s0-c403-st10-20261218" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=4&r=Julang&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="49%" alt="Julang: " /></picture></a>
-<a href="https://github.com/fawwazjs/Secure-Multiplayer-Game-Simulation"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=5&r=Secure-Multiplayer-Game-Simulation&mode=light&v=f6-r36-s0-c403-st10-20261218" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=5&r=Secure-Multiplayer-Game-Simulation&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="49%" alt="Secure-Multiplayer-Game-Simulation: " /></picture></a>
+<a href="https://github.com/fawwazjs/ngelayar"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=light&v=f6-r36-s0-c403-st10-20261219" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=0&r=ngelayar&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="49%" alt="ngelayar: " /></picture></a>
+<a href="https://github.com/fawwazjs/FP-AI-Kelompok7"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=1&r=FP-AI-Kelompok7&mode=light&v=f6-r36-s0-c403-st10-20261219" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=1&r=FP-AI-Kelompok7&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="49%" alt="FP-AI-Kelompok7: Final Project AI Kelompok 7 Kelas A" /></picture></a>
+<a href="https://github.com/fawwazjs/FP-CRYPTOGRAPHY-Kel11"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=2&r=FP-CRYPTOGRAPHY-Kel11&mode=light&v=f6-r36-s0-c403-st10-20261219" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=2&r=FP-CRYPTOGRAPHY-Kel11&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="49%" alt="FP-CRYPTOGRAPHY-Kel11: " /></picture></a>
+<a href="https://github.com/fawwazjs/mqtt-digital-signage"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=3&r=mqtt-digital-signage&mode=light&v=f6-r36-s0-c403-st10-20261219" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=3&r=mqtt-digital-signage&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="49%" alt="mqtt-digital-signage: " /></picture></a>
+<a href="https://github.com/arkeian/Julang"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=4&r=Julang&mode=light&v=f6-r36-s0-c403-st10-20261219" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=4&r=Julang&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="49%" alt="Julang: " /></picture></a>
+<a href="https://github.com/fawwazjs/Secure-Multiplayer-Game-Simulation"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=5&r=Secure-Multiplayer-Game-Simulation&mode=light&v=f6-r36-s0-c403-st10-20261219" /><img src="https://www.gitskins.com/api/section/map-card?username=fawwazjs&i=5&r=Secure-Multiplayer-Game-Simulation&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="49%" alt="Secure-Multiplayer-Game-Simulation: " /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=light&v=f6-r36-s0-c403-st10-20261218" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=dark&v=f6-r36-s0-c403-st10-20261218" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=light&v=f6-r36-s0-c403-st10-20261219" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=fawwazjs&mode=dark&v=f6-r36-s0-c403-st10-20261219" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 <h1 align="center">Hello <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Ahmad Fawwaz</h1>
